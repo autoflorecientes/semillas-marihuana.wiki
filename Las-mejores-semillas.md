@@ -1,5 +1,1 @@
 ¿Por qué elegir las semillas Autoflowering? La vida puede ser muy ocupada y el tiempo es precioso, pero eso no significa que no debas disfrutar de todos los subidones y sabores que esperas de nuestras variedades regulares y feminizadas. El alto contenido de THC y el alto rendimiento de nuestras nuevas variedades Autoflowering es asombroso! Si no tienes tiempo, ¿quieres una respuesta rápida? Levanta los pies y deja que nuestras increíbles semillas feminizadas autoflorecientes hagan todo el trabajo duro.
-
-[https://www.semillas-de-marihuana.com/69-recomendadas-autoflorecientes](https://www.semillas-de-marihuana.com/69-recomendadas-autoflorecientes)
-
-<a href="https://www.semillas-de-marihuana.com/69-recomendadas-autoflorecientes" rel="follow">https://www.semillas-de-marihuana.com/69-recomendadas-autoflorecientes</a>
